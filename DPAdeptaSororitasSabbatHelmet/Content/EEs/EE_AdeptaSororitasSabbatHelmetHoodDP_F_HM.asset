@@ -9,18 +9,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -2086151842, guid: fbded70dbca23764f9de130a41c8eed4, type: 3}
-  m_Name: EE_AdeptaSororitasSabbatHelmetDP_F_HM
+  m_Script: {fileID: -2086151842, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
+  m_Name: EE_AdeptaSororitasSabbatHelmetHoodDP_F_HM
   m_EditorClassIdentifier: 
   IsExportEnabled: 0
   CantBeHiddenByDollRoom: 0
   ShowAboveAllIgnoreLayer: 0
-  m_RequiresDlc:
-    guid: 
   Layer: 200
   m_HideBodyParts: 17624465546
   ShowLowerMaterials: 1
-  isOnlyRightBP: 0
   SkeletonModifiers: []
   PrimaryColorsProfile: {fileID: 0}
   SecondaryColorsProfile: {fileID: 0}
@@ -31,14 +28,14 @@ MonoBehaviour:
   m_SecondaryRamps: []
   BodyParts:
   - m_Type: 256
-    RendererPrefab: {fileID: 919132149155446097, guid: 2f213bfa1bb154a4284b96e1c2766620,
+    RendererPrefab: {fileID: 919132149155446097, guid: 5616eac36078ade46948ee047a10e7e8,
       type: 3}
     Material: {fileID: 2100000, guid: 870cca9c74c74994b956ed5f3be22157, type: 2}
     Textures:
-    - ActiveTexture: {fileID: 2800000, guid: 10e3a3f90cf64924a9354983e3e3c8e9, type: 3}
-      DiffuseTexture: {fileID: 2800000, guid: 10e3a3f90cf64924a9354983e3e3c8e9, type: 3}
-      NormalTexture: {fileID: 2800000, guid: 7467ccdb1844cb04197e5045185d1ed7, type: 3}
-      MaskTexture: {fileID: 2800000, guid: 64b017b6c1f43654eb8c859cb24075d4, type: 3}
+    - ActiveTexture: {fileID: 2800000, guid: af33214fd0874014ca54f40678a4230d, type: 3}
+      DiffuseTexture: {fileID: 2800000, guid: af33214fd0874014ca54f40678a4230d, type: 3}
+      NormalTexture: {fileID: 2800000, guid: 733a828b163d5de488f6f0b9297c005c, type: 3}
+      MaskTexture: {fileID: 2800000, guid: 7661ed5f13938ae4bb5a5a4d9262c008, type: 3}
       RampShadowTexture: {fileID: 0}
       DefaultMask1: {fileID: 0}
       DefaultMask2: {fileID: 0}

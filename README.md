@@ -51,6 +51,6 @@ With the engine version change in the v1.5 update, Owlcat broke the modding pipe
 The mod will be incompatible with any other mod that edits the CommandAction9 and CommandAction10 blueprints for the Argenta_Q2_ArgentaReturn_KTC cutscene. It's an unfortunate limitation of the way Owlmod blueprint patches work. It will probably also break (at least until I update it) if Owlcat patch those blueprints or otherwise alter the scene at some point to fix the vanilla bug.
 
 ## Acknowledgements
-Many thanks to the modders on the Owlcat Dicord, but particularly microsoftenator2022 and Kurufinve, for helping to coach me through my ineptitude in order to get the mod working.
-
-Chinese localisation kindly supplied by Komoechan.
+* Many thanks to the modders on the Owlcat Dicord, but particularly microsoftenator2022 and Kurufinve, for helping to coach me through my ineptitude in order to get the mod working.
+* Chinese localisation kindly supplied by Komoechan.
+* Russian translation kindly supplied by JorianGrayd/MRokatansky.

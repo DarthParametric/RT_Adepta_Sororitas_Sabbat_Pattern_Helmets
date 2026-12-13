@@ -404,3 +404,7 @@ GamePath.props
 *.tga
 *.png
 *.fbx
+
+# Exclude the Generated folder to appease Kuru
+DPAdeptaSororitasSabbatHelmet/Generated/
+Generated.meta
